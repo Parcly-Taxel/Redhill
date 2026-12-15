@@ -8,9 +8,10 @@ module
 public import Mathlib.Data.Finset.Lattice.Fold
 public import Mathlib.Data.Fintype.Basic
 
-/-!
-# Maximum absolute value of a tuple of integers
--/
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
+/-! # Maximum absolute value of a tuple of integers -/
 
 public section
 

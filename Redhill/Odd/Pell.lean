@@ -7,9 +7,10 @@ module
 
 public import Mathlib.RingTheory.Radical.NatInt
 
-/-!
-# Pell equation for the odd case
--/
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
+/-! # Pell equation for the odd case -/
 
 public section
 

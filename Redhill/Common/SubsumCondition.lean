@@ -11,9 +11,10 @@ public import Mathlib.Algebra.Order.Ring.Nat
 public import Mathlib.Basic.Sign.Defs
 public import Mathlib.Data.Finset.Sort
 
-/-!
-# Subsum conditions
--/
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
+/-! # Subsum conditions -/
 
 @[expose] public section
 
