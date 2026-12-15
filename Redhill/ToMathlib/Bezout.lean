@@ -8,9 +8,10 @@ module
 public import Mathlib.Data.Int.ModEq
 public import Mathlib.RingTheory.Coprime.Lemmas
 
-/-!
-# Proving coprimality of integers through Bézout reduction
--/
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
+/-! # Proving coprimality of integers through Bézout reduction -/
 
 public section
 

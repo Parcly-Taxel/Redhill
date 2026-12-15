@@ -10,6 +10,9 @@ public import Mathlib.Data.Nat.Factors
 public import Mathlib.Data.ZMod.Defs
 public import Redhill.Common.PrimeChain
 
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
 /-!
 # VW pairs
 
@@ -110,11 +113,14 @@ lemma not_dvd_nonDividingShift_of_three_le (hp : 3 ≤ p) :
     exact (show 2 ∣ 4 by decide).trans dw
   simpa using min'_mem _ (nonempty_double_not_dvd v w p hp)
 
-/-- `crtShift v w m` is a number that can be added to `v, w` such that
+/--
+`crtShift v w m` is a number that can be added to `v, w` such that
+
 * no number in `[3,m]` divides the resulting `v` or `w`
 * the resulting `w` is odd.
 
-This number is calculated through the Chinese remainder theorem. -/
+This number is calculated through the Chinese remainder theorem.
+-/
 def crtShift (v w m : ℕ) : ℕ :=
   chineseRemainderOfFinset (nonDividingShift v w) id (fourAndOddPrimes m)
     (by simp [zero_notMem_fourAndOddPrimes]) fourAndOddPrimes_pairwise_coprime

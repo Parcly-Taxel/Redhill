@@ -12,6 +12,9 @@ public import Mathlib.Tactic.IntervalCases
 public import Redhill.Common.PairwiseCoprime
 public import Redhill.Common.VWPair
 
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
 /-!
 # Definitions for the odd case
 

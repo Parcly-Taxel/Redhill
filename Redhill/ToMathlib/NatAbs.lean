@@ -7,9 +7,10 @@ module
 
 public import Mathlib.Data.Int.Order.Basic
 
-/-!
-# Lemmas on `Int.natAbs`
--/
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
+/-! # Lemmas on `Int.natAbs` -/
 
 public section
 

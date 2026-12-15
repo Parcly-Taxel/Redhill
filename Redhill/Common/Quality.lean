@@ -11,9 +11,10 @@ public import Mathlib.RingTheory.PrincipalIdealDomain
 public import Mathlib.RingTheory.Radical.Basic
 public import Redhill.Common.MaxAbs
 
-/-!
-# Qualities of tuples and sets of tuples
--/
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
+/-! # Qualities of tuples and sets of tuples -/
 
 public section
 

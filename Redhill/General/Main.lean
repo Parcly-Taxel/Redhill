@@ -10,9 +10,10 @@ public import Redhill.Common.Conjectures
 public import Redhill.General.Coprime
 public import Redhill.General.Subsum
 
-/-!
-# The general case (Theorem 1.14)
--/
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
+/-! # The general case (Theorem 1.14) -/
 
 public section
 

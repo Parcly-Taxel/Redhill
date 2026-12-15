@@ -9,6 +9,9 @@ public import Mathlib.FieldTheory.Finite.Basic
 public import Redhill.Common.PairwiseCoprime
 public import Redhill.General.Defs
 
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
 /-!
 # Coprimality proof for the general case
 

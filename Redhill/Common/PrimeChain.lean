@@ -8,6 +8,9 @@ module
 public import Mathlib.Data.Nat.Prime.Infinite
 public import Redhill.Common.SubsumCondition
 
+set_option doc.verso true
+set_option doc.verso.suggestions false
+
 /-!
 # Prime chains
 
