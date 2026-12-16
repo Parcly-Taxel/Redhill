@@ -40,7 +40,7 @@ in Lemma 2.2. -/
 structure VWPair (u m : ℕ) where
   /-- `v` in the paper -/
   v : ℕ
-  /-- `w` in the paper, **negated** -/
+  /-- `w` in the paper, *negated* -/
   w : ℕ
   /-- `u = v + w` in the paper -/
   eq_add : w = u + v

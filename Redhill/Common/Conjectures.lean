@@ -18,7 +18,7 @@ set_option doc.verso.suggestions false
 
 open Finset
 
-/-- The **abc conjecture** itself, using `quality`. -/
+/-- The *abc conjecture* itself, using `quality`. -/
 def ABCConjecture : Prop :=
   quality {a : Fin 3 → ℤ | ∑ i, a i = 0 ∧ univ.gcd a = 1} = 1
 
@@ -26,7 +26,7 @@ def ABCConjecture : Prop :=
 def nConjectureTuples (n : ℕ) : Set (Fin n → ℤ) :=
   {a | ∑ i, a i = 0 ∧ SSC a ∧ univ.gcd a = 1}
 
-/-- Browkin and Brzeziński's **`n`-conjecture** for a fixed `n`.
+/-- Browkin and Brzeziński's *`n`-conjecture* for a fixed `n`.
 The conjecture itself is `∀ n ≥ 3, NConjecture n`. -/
 def NConjecture (n : ℕ) : Prop :=
   quality (nConjectureTuples n) = (2 * n - 5 : ℕ)
@@ -35,7 +35,7 @@ def NConjecture (n : ℕ) : Prop :=
 def strongNConjectureTuples (n : ℕ) : Set (Fin n → ℤ) :=
   {a | ∑ i, a i = 0 ∧ PairwiseCoprime a}
 
-/-- Browkin's **strong `n`-conjecture** for a fixed `n`.
+/-- Browkin's *strong `n`-conjecture* for a fixed `n`.
 The conjecture itself is `∀ n ≥ 3, StrongNConjecture n`. -/
 def StrongNConjecture (n : ℕ) : Prop :=
   quality (strongNConjectureTuples n) < ⊤
@@ -44,7 +44,7 @@ def StrongNConjecture (n : ℕ) : Prop :=
 def ramaekersTuples (n : ℕ) : Set (Fin n → ℤ) :=
   {a | ∑ i, a i = 0 ∧ SSC a ∧ PairwiseCoprime a}
 
-/-- **Ramaekers's conjecture** for a fixed `n`.
+/-- *Ramaekers's conjecture* for a fixed `n`.
 The conjecture itself is `∀ n ≥ 3, RamaekersConjecture n`. -/
 def RamaekersConjecture (n : ℕ) : Prop :=
   quality (ramaekersTuples n) = 1

@@ -21,7 +21,7 @@ namespace OddCase
 variable {n : ℕ} {F : Finset ℕ} {k : ℕ}
 
 variable (n F k) in
-/-- The sequence of `(n + 5)`-tuples **completely** contained in `factorFreeTuples F n`
+/-- The sequence of `(n + 5)`-tuples *completely* contained in `factorFreeTuples F n`
 (for `n` even and `0, 1, 2, 5, 10 ∉ F`) and having qualities tending to `5 / 3`. -/
 def tupPell : Fin (n + 5) → ℤ :=
   tup n F ((pell (Y n F ^ 2) k).1 * Y n F)

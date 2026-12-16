@@ -17,7 +17,7 @@ set_option doc.verso.suggestions false
 # Ramaekers's conjecture is false for `n = 4`
 
 This construction was originally found by Tom Adamczewski using GPT-6 Astra
-and posted at https://github.com/tadamcz/n-conjecture-strong.
+and posted at {url}`https://github.com/tadamcz/n-conjecture-strong`.
 The port to Redhill was done by me without any (further) LLM usage whatsoever.
 -/
 
