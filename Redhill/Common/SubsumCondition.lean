@@ -196,7 +196,7 @@ theorem pair_of_sum_natAbs_lt (hi : ∑ k ∈ {i, j}ᶜ, (a k).natAbs < (a i).na
     IsSubsumBlock a {i, j} := by
   obtain rfl | hn := eq_or_ne i j
   · simp [singleton]
-  let f : Fin 2 ↪ Fin n := ⟨fun | 0 => i | 1 => j, fun i₁ i₂ h ↦ by lia⟩
+  let f : Fin 2 ↪ Fin n := ⟨fun | 0 => i | 1 => j, fun i₁ i₂ h ↦ by grind⟩
   have mf : univ.map f = {i, j} := by ext k; simp [f]; tauto
   rw [← mf]
   refine of_sum_natAbs_lt _ fun b ncb ↦ ?_
@@ -211,13 +211,13 @@ theorem pair_of_sum_natAbs_lt (hi : ∑ k ∈ {i, j}ᶜ, (a k).natAbs < (a i).na
     · exact ncb.symm
   intro b₁ b₂ hb
   cases b₁ <;> cases b₂ <;> simp at hb
-  case zero.neg => simpa using hj
-  case zero.pos => simpa using hj
-  case neg.zero => simpa using hi
-  case pos.zero => simpa using hi
+  case zero.neg_one => simpa using hj
+  case zero.one => simpa using hj
+  case neg_one.zero => simpa using hi
+  case one.zero => simpa using hi
   all_goals
     rw [Int.mul_nonpos_iff] at hprod
-    simp only [pos_eq_one, neg_eq_neg_one, coe_neg, coe_one]
+    simp only [coe_neg, coe_one]
     lia
 
 /-- Reduce a subsum block to a single element when proving the strong subsum condition. -/

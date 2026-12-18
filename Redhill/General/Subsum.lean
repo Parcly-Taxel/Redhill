@@ -270,7 +270,7 @@ lemma isSubsumBlock_redEmb1 :
         b₃ * (X F h - Y F) ^ 5 + b₄ * -(X F h + Y F) ^ 5).natAbs by
     apply this
     contrapose! ncb
-    exact ⟨b 0, fun i ↦ by fin_cases i <;> lia⟩
+    exact ⟨b 0, fun i ↦ by fin_cases i <;> lia -filterFacts⟩
   exact fun hb ↦ X_le_natAbs_redEmb1 hh hb
 
 lemma tupReduce_tup {c₁ : n + 2 = n + 6 - #(univ.map redEmb1)} :

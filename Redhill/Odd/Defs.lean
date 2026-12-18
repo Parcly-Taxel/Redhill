@@ -261,7 +261,7 @@ lemma not_dvd_tup (dx : ↑(Y n F) ∣ x) (dF : Disjoint {0, 1, 2, 5, 10} F) :
         dvd_add_right (dx.mul_left _)]
       norm_cast
       obtain hf' | hf' := le_or_gt f 10
-      · interval_cases f <;> lia
+      · interval_cases f <;> lia -filterFacts
       · exact not_dvd_of_pos_of_lt (by decide) hf'
     · rw [tup_natAdd_four, dvd_neg,
         show (x + 1) ^ 5 = (x ^ 4 + 5 * x ^ 3 + 10 * x ^ 2 + 10 * x + 5) * x + 1 by ring,
