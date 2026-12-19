@@ -10,9 +10,6 @@ public import Mathlib.Tactic.FinCases
 public import Mathlib.Tactic.Ring
 public import Redhill.Common.VWPair
 
-set_option doc.verso true
-set_option doc.verso.suggestions false
-
 /-!
 # Definitions for the general case
 

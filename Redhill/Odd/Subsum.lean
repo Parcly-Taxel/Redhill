@@ -11,9 +11,6 @@ public import Redhill.Odd.Defs
 public import Redhill.ToMathlib.NatAbs
 public import Redhill.ToMathlib.NatSumProd
 
-set_option doc.verso true
-set_option doc.verso.suggestions false
-
 /-! # Subsum condition for the odd case -/
 
 namespace OddCase

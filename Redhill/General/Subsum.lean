@@ -11,9 +11,6 @@ public import Redhill.Common.MaxAbs
 public import Redhill.General.Defs
 public import Redhill.ToMathlib.NatAbs
 
-set_option doc.verso true
-set_option doc.verso.suggestions false
-
 /-! # Subsum condition for the general case -/
 
 namespace GeneralCase

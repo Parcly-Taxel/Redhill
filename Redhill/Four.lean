@@ -10,9 +10,6 @@ public import Redhill.Common.Conjectures
 public import Redhill.ToMathlib.Bezout
 public import Redhill.ToMathlib.NatAbs
 
-set_option doc.verso true
-set_option doc.verso.suggestions false
-
 /-!
 # Ramaekers's conjecture is false for `n = 4`
 

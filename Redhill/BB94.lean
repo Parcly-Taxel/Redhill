@@ -9,9 +9,6 @@ public import Mathlib.Analysis.SpecialFunctions.Pow.Real
 public import Mathlib.RingTheory.Radical.NatInt
 public import Redhill.Common.Conjectures
 
-set_option doc.verso true
-set_option doc.verso.suggestions false
-
 /-! # Browkin and Brzeziński's 1994 result -/
 
 public section

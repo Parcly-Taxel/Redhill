@@ -11,9 +11,6 @@ public import Mathlib.Algebra.Order.Ring.Nat
 public import Mathlib.Basic.Sign.Defs
 public import Mathlib.Data.Finset.Sort
 
-set_option doc.verso true
-set_option doc.verso.suggestions false
-
 /-! # Subsum conditions -/
 
 @[expose] public section
@@ -196,7 +193,7 @@ theorem pair_of_sum_natAbs_lt (hi : ∑ k ∈ {i, j}ᶜ, (a k).natAbs < (a i).na
     IsSubsumBlock a {i, j} := by
   obtain rfl | hn := eq_or_ne i j
   · simp [singleton]
-  let f : Fin 2 ↪ Fin n := ⟨fun | 0 => i | 1 => j, fun i₁ i₂ h ↦ by grind⟩
+  let f : Fin 2 ↪ Fin n := ⟨fun | 0 => i | 1 => j, fun i₁ i₂ h ↦ by lia +splitMatch⟩
   have mf : univ.map f = {i, j} := by ext k; simp [f]; tauto
   rw [← mf]
   refine of_sum_natAbs_lt _ fun b ncb ↦ ?_

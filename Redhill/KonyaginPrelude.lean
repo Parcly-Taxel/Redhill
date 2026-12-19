@@ -10,9 +10,6 @@ import Mathlib.Data.Nat.Prime.Int
 import Mathlib.RingTheory.Radical.NatInt
 public import Redhill.Common.Conjectures
 
-set_option doc.verso true
-set_option doc.verso.suggestions false
-
 /-! # The "warm-up" result (Theorem 2.1) -/
 
 public section

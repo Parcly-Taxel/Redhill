@@ -9,9 +9,6 @@ public import Redhill.Common.PairwiseCoprime
 public import Redhill.Common.Quality
 public import Redhill.Common.SubsumCondition
 
-set_option doc.verso true
-set_option doc.verso.suggestions false
-
 /-! # Definitions of the tuple sets and conjectures considered in the paper -/
 
 @[expose] public section

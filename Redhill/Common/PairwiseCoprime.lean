@@ -8,9 +8,6 @@ module
 public import Mathlib.Algebra.GCDMonoid.Finset
 public import Mathlib.RingTheory.Coprime.Lemmas
 
-set_option doc.verso true
-set_option doc.verso.suggestions false
-
 /-! # Pairwise coprimality -/
 
 public section

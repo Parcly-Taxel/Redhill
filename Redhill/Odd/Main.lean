@@ -9,9 +9,6 @@ public import Redhill.Odd.Pell
 public import Redhill.Odd.Subsum
 public import Redhill.Common.Conjectures
 
-set_option doc.verso true
-set_option doc.verso.suggestions false
-
 /-! # The odd case (Theorem 1.13) -/
 
 public section
